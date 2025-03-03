@@ -1,5 +1,3 @@
 ## Database Schema Design
 
-![db-schema]
-
-[db-schema]: ./images/bnb-connect-schema.png
+![image](https://github.com/user-attachments/assets/ef47a59d-36b3-4d47-b8c9-2ed3ead6e832)
